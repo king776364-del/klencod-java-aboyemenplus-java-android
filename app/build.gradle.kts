@@ -23,6 +23,8 @@ dependencies {
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.activity:activity:1.10.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
-    implementation("org.webrtc:google-webrtc:1.0.32006")
+    // النسخة القديمة org.webrtc:google-webrtc:1.0.32006 لم تعد منشورة على Maven Central.
+    // هذا البديل يحافظ على حزم org.webrtc نفسها ومتاح من Maven Central.
+    implementation("com.infobip:google-webrtc:1.0.45036")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
 }
